@@ -1,0 +1,35 @@
+[
+  {
+    "circuit": "WTA",
+    "year": 2026,
+    "expected": 55,
+    "basis": "completed_calendar",
+    "source": "https://www.wtatennis.com/tournaments?status=all&year=2026",
+    "note": "Includes four Grand Slams, United Cup and Finals; formats require verification."
+  },
+  {
+    "circuit": "WTA125",
+    "year": 2026,
+    "expected": 67,
+    "basis": "completed_calendar",
+    "source": "https://www.wtatennis.com/tournaments/wta-125?status=all&year=2026",
+    "crosscheck": "https://www.wtatennis.com/news/4627088",
+    "note": "67 unique IDs; Limoges also appears in the featured card, counted once."
+  },
+  {
+    "circuit": "ATP",
+    "year": 2026,
+    "expected": 63,
+    "basis": "planned_only",
+    "source": "https://www.atptour.com/en/news/2026-atp-tour-calendar-announced",
+    "note": "59 announced plus four slams; reconcile actual completed events; not a final expected count."
+  },
+  {
+    "circuit": "CHALLENGER",
+    "year": 2026,
+    "expected": null,
+    "basis": "unverified",
+    "source": "https://www.atptour.com/en/scores/results-archive",
+    "note": "Historical archive not reconciled; do not infer count."
+  }
+]
